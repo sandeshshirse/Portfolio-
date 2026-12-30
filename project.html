@@ -1,84 +1,8 @@
 <!DOCTYPE html>
 
-<html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>My Projects</title>
+<html lang="en">
 
-<style>
-    body {
-        font-family: Arial, sans-serif;
-        margin: 30px;
-        background-color: #f5f5f5;
-        color: #333;
-    }
-
-    h2 {
-        text-align: center;
-        color: #222;
-    }
-
-    p {
-        text-align: center;
-        margin-bottom: 25px;
-    }
-
-    .table-container {
-        overflow-x: auto;
-    }
-
-    table {
-        width: 100%;
-        border-collapse: collapse;
-        background-color: white;
-    }
-
-    th, td {
-        border: 1px solid #ccc;
-        padding: 12px;
-        text-align: left;
-        vertical-align: middle;
-    }
-
-    th {
-        background-color: #333;
-        color: white;
-    }
-
-    tr:nth-child(even) {
-        background-color: #f2f2f2;
-    }
-
-    img {
-        width: 150px;
-        height: auto;
-        margin-top: 8px;
-        border-radius: 5px;
-    }
-
-    a {
-        color: #0066cc;
-        text-decoration: none;
-    }
-
-    a:hover {
-        text-decoration: underline;
-    }
-
-    .back-button {
-        display: inline-block;
-        margin-top: 25px;
-        padding: 10px 18px;
-        background-color: #333;
-        color: white;
-        border-radius: 5px;
-    }
-
-    .back-button:hover {
-        background-color: #555;
-        text-decoration: none;
-    }
-</style>
-
-
-</head>
+<head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>My Projects</title> </head>
 
 <body>
 
@@ -86,118 +10,111 @@
 
 <p>Here are the projects I have built and am currently working on.</p>
 
-<div class="table-container">
+<table border="1" cellpadding="6">
 
-    <table>
+    <tr>
+        <th>Project Name</th>
+        <th>Year / Status</th>
+        <th>Basic Information</th>
+        <th>Website / Screenshot</th>
+    </tr>
 
-        <tr>
-            <th>Project Name</th>
-            <th>Year / Status</th>
-            <th>Basic Information</th>
-            <th>Website / Screenshot</th>
-        </tr>
+    <tr>
+        <td>VibeCheck</td>
+        <td>2026 - Ongoing</td>
+        <td>
+            Mobile-first social-discovery web app for college students launching at ICEM, Pune.
+            Built on Firebase Spark and Vercel Hobby with a 28-category DNA Lab compatibility
+            system (6 pillars), exact-favourites catalog, and expiring trend layer.
+        </td>
+        <td>
+            <a href="#">Visit Project</a><br>
+            <img src="vibecheck-screenshot.png" alt="VibeCheck screenshot" width="150">
+        </td>
+    </tr>
 
-        <tr>
-            <td>VibeCheck</td>
-            <td>2026 - Ongoing</td>
-            <td>
-                Mobile-first social-discovery web app for college students
-                launching at ICEM, Pune. Built on Firebase Spark and Vercel
-                Hobby with a 28-category DNA Lab compatibility system
-                (6 pillars), exact-favourites catalog, and expiring trend layer.
-            </td>
-            <td>
-                <a href="#" target="_blank">Visit Project</a><br>
-                <img src="vibecheck-screenshot.png" alt="VibeCheck screenshot">
-            </td>
-        </tr>
+    <tr>
+        <td>SutraMeet (Minor Project)</td>
+        <td>Nov 2026 - Completed</td>
+        <td>
+            Minor project (report and presentation) for a student meeting and accountability
+            platform built with teammates.
+        </td>
+        <td>
+            <a href="#">View Project</a><br>
+            <img src="sutrameet-screenshot.png" alt="SutraMeet screenshot" width="150">
+        </td>
+    </tr>
 
-        <tr>
-            <td>SutraMeet (Minor Project)</td>
-            <td>Nov 2026 - Completed</td>
-            <td>
-                Minor project (report and presentation) for a student
-                meeting and accountability platform built with teammates.
-            </td>
-            <td>
-                <a href="#" target="_blank">View Project</a><br>
-                <img src="sutrameet-screenshot.png" alt="SutraMeet screenshot">
-            </td>
-        </tr>
+    <tr>
+        <td>Agentic AI Content Creation Bot</td>
+        <td>2025-26</td>
+        <td>
+            Autonomous Python agent using a multi-step agentic pipeline and tool-calling
+            to search topics online and generate structured content drafts.
+        </td>
+        <td>
+            <a href="#">View Project</a><br>
+            <img src="content-bot-screenshot.png" alt="Content Bot screenshot" width="150">
+        </td>
+    </tr>
 
-        <tr>
-            <td>Agentic AI Content Creation Bot</td>
-            <td>2025-26</td>
-            <td>
-                Autonomous Python agent using a multi-step agentic pipeline
-                and tool-calling to search topics online and generate
-                structured content drafts.
-            </td>
-            <td>
-                <a href="#" target="_blank">View Project</a><br>
-                <img src="content-bot-screenshot.png" alt="Content Bot screenshot">
-            </td>
-        </tr>
+    <tr>
+        <td>Legal Information Agentic Bot</td>
+        <td>2025-26</td>
+        <td>
+            Conversational AI assistant providing Indian law information using an agentic
+            framework with query routing and retrieval logic.
+        </td>
+        <td>
+            <a href="#">View Project</a><br>
+            <img src="legal-bot-screenshot.png" alt="Legal Bot screenshot" width="150">
+        </td>
+    </tr>
 
-        <tr>
-            <td>Legal Information Agentic Bot</td>
-            <td>2025-26</td>
-            <td>
-                Conversational AI assistant providing Indian law information
-                using an agentic framework with query routing and retrieval logic.
-            </td>
-            <td>
-                <a href="#" target="_blank">View Project</a><br>
-                <img src="legal-bot-screenshot.png" alt="Legal Bot screenshot">
-            </td>
-        </tr>
+    <tr>
+        <td>Algorithm-Based Topic Search Engine</td>
+        <td>2025-26</td>
+        <td>
+            Topic-ranking search engine built using Data Structures and Algorithms (DSA)
+            concepts to surface relevant results efficiently.
+        </td>
+        <td>
+            <a href="#">View Project</a><br>
+            <img src="search-engine-screenshot.png" alt="Search Engine screenshot" width="150">
+        </td>
+    </tr>
 
-        <tr>
-            <td>Algorithm-Based Topic Search Engine</td>
-            <td>2025-26</td>
-            <td>
-                Topic-ranking search engine built using Data Structures
-                and Algorithms (DSA) concepts to surface relevant results efficiently.
-            </td>
-            <td>
-                <a href="#" target="_blank">View Project</a><br>
-                <img src="search-engine-screenshot.png" alt="Search Engine screenshot">
-            </td>
-        </tr>
+    <tr>
+        <td>Inter-College Personalized Coding Platform</td>
+        <td>2026</td>
+        <td>
+            Co-created with a friend to offer personalized coding learning across colleges;
+            enrolled 18 paying students.
+        </td>
+        <td>
+            <a href="#">View Project</a><br>
+            <img src="coding-platform-screenshot.png" alt="Coding Platform screenshot" width="150">
+        </td>
+    </tr>
 
-        <tr>
-            <td>Inter-College Personalized Coding Platform</td>
-            <td>2026</td>
-            <td>
-                Co-created with a friend to offer personalized coding
-                learning across colleges; enrolled 18 paying students.
-            </td>
-            <td>
-                <a href="#" target="_blank">View Project</a><br>
-                <img src="coding-platform-screenshot.png" alt="Coding Platform screenshot">
-            </td>
-        </tr>
+    <tr>
+        <td>Personal HTML Portfolio Website</td>
+        <td>Dec 2026 - Live</td>
+        <td>
+            Multi-page simple HTML portfolio site built and hosted using GitHub Pages.
+        </td>
+        <td>
+            <a href="index.html">Open Site</a><br>
+            <img src="portfolio-screenshot.png" alt="Portfolio screenshot" width="150">
+        </td>
+    </tr>
 
-        <tr>
-            <td>Personal HTML Portfolio Website</td>
-            <td>Dec 2026 - Live</td>
-            <td>
-                Multi-page simple HTML portfolio site built and hosted
-                using GitHub Pages.
-            </td>
-            <td>
-                <a href="index.html">Open Site</a><br>
-                <img src="portfolio-screenshot.png" alt="Portfolio screenshot">
-            </td>
-        </tr>
-
-    </table>
-
-</div>
+</table>
 
 <br>
 
-<a href="index.html" class="back-button">← Back to Home</a>
+<a href="index.html">Back to Home</a>
 
 
 </body> </html>
